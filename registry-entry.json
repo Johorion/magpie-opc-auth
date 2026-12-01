@@ -1,0 +1,11 @@
+{
+  "package": "magpie-opc-auth",
+  "name": "一人公司社区 FiimeOPC",
+  "providers": [
+    "opc"
+  ],
+  "summary": {
+    "en": "Sign in to opc.fiime.cn through an isolated window, an invite-code registration or a pasted cookie; the card shows your Token wallet, daily quota, task progress and invite code, chat runs on the site's OpenAI-compatible endpoint, and check-in is one click.",
+    "zh": "隔离窗口、邀请码注册或粘贴 Cookie 三种方式登录 opc.fiime.cn；卡片给 Token 余额、每日用量、任务进度与邀请码，对话走站点自己的 OpenAI 兼容端点，签到一键完成。"
+  }
+}
