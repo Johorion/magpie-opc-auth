@@ -73,5 +73,5 @@ npm pack --dry-run            # 打包面：README / CHANGELOG / 新文档在不
 
 ## 六、许可与归属
 
-本仓库以 MIT 发布。引用的官方文档与 `magpie` 代码片段版权归 magpie 官方（MIT, Copyright (c) 2026 magpie）。
+本仓库以 MIT 发布。引用的官方文档与 `magpie` 代码片段版权归 johorion（MIT, Copyright (c) 2026 johorion）。
 引用超过 3 行时，在引用处保留这句归属。详见 [OFFICIAL-SOURCES.md](./OFFICIAL-SOURCES.md) 顶部。
